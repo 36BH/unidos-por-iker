@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frontón Hernández — Canchas de frontón en San Mateo Cuautepec, Tultitlán, Estado de México. Abierto todos los días de 10:00 AM a 7:00 PM. Reservas, torneos y ambiente familiar.">
+    <meta name="keywords" content="frontón, cancha de frontón, San Mateo Cuautepec, Tultitlán, Estado de México, reservas, torneos de frontón, frontenis">
+    <meta property="og:title" content="Frontón Hernández — San Mateo Cuautepec">
+    <meta property="og:description" content="Canchas de frontón profesionales en San Mateo Cuautepec. Abierto todos los días 10 AM – 7 PM. Reservas y torneos.">
+    <meta property="og:type" content="business.business">
+    <meta property="og:image" content="https://36bh.github.io/fronton-hernandez/cancha.jpg">
+    <meta property="og:url" content="https://36bh.github.io/fronton-hernandez/">
+    <link rel="canonical" href="https://36bh.github.io/fronton-hernandez/">
+    <title>Frontón Hernández — Canchas de Frontón en San Mateo Cuautepec</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "Frontón Hernández",
+      "description": "Canchas de frontón en San Mateo Cuautepec, Tultitlán, Estado de México. Ambiente familiar, reservas y torneos.",
+      "image": "https://36bh.github.io/fronton-hernandez/cancha.jpg",
+      "url": "https://36bh.github.io/fronton-hernandez/",
+      "telephone": "+525533487650",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle Nezahualcóyotl, Manzana 140, Lote 13, Col. Solidaridad 2a. Sección",
+        "addressLocality": "San Mateo Cuautepec, Tultitlán",
+        "addressRegion": "Estado de México",
+        "addressCountry": "MX"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      "priceRange": "$",
+      "sport": "Frontón"
+    }
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+
+        /* ── Hero ── */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 100%);
+            color: white;
+            overflow: hidden;
+        }
+        .hero-img {
+            width: 100%;
+            height: 46vh;
+            min-height: 260px;
+            max-height: 520px;
+            object-fit: cover;
+            display: block;
+            opacity: 0.85;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(13,40,23,0.92) 0%, rgba(13,40,23,0.25) 55%, rgba(13,40,23,0.15) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem;
+        }
+        .hero-overlay h1 {
+            font-size: 2.6rem;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+            line-height: 1.15;
+        }
+        .hero-overlay p {
+            font-size: 1.15rem;
+            opacity: 0.95;
+            margin-top: 0.3rem;
+        }
+        .hero-cta {
+            margin-top: 1rem;
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        nav {
+            background-color: #0d2817;
+            padding: 0.9rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #96C61C; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+
+        section { padding: 3rem 0; border-bottom: 1px solid #eee; }
+        section:last-of-type { border-bottom: none; }
+
+        h2 {
+            color: #1a472a;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-left: 4px solid #96C61C;
+            padding-left: 1rem;
+        }
+
+        .video-wrap {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+            background: #000;
+        }
+        .video-wrap video { width: 100%; display: block; }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .info-card {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #96C61C;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .info-card h3 { color: #1a472a; margin-bottom: 1rem; font-size: 1.3rem; }
+        .info-card p { color: #555; margin: 0.5rem 0; }
+
+        .contact-btn, .whatsapp-btn, .app-btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s, transform 0.15s;
+            font-size: 1rem;
+        }
+        .contact-btn { background: #96C61C; color: #1a472a; margin-top: 1rem; }
+        .contact-btn:hover { background: #7aa814; }
+        .whatsapp-btn { background: #25D366; color: white; margin-top: 1rem; margin-left: 0.8rem; }
+        .whatsapp-btn:hover { background: #20ba5a; }
+
+        #map {
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border: 0;
+        }
+        .location-info {
+            background: #f0f7f3;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        .location-info p { margin: 0.5rem 0; color: #555; }
+
+        .app-section {
+            background: linear-gradient(135deg, #2d5a3d 0%, #1a472a 100%);
+            color: white;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-radius: 10px;
+            margin: 2rem 0 3rem;
+        }
+        .app-section h2 { color: white; border-left-color: #96C61C; display: inline-block; }
+        .app-btn {
+            margin-top: 1rem;
+            padding: 1rem 2.2rem;
+            background: #96C61C;
+            color: #1a472a;
+            font-size: 1.15rem;
+        }
+        .app-btn:hover { background: #7aa814; transform: translateY(-2px); }
+
+        /* ── Reserva de cancha ── */
+        .booking-card {
+            background: #f9f9f9;
+            border: 1px solid #e5e5e5;
+            border-left: 4px solid #96C61C;
+            border-radius: 8px;
+            padding: 1.5rem;
+            max-width: 560px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+        }
+        .bk-label {
+            display: block;
+            font-weight: 700;
+            color: #1a472a;
+            margin: 1.1rem 0 0.4rem;
+        }
+        .bk-label:first-child { margin-top: 0; }
+        .bk-input {
+            width: 100%;
+            padding: 0.7rem 0.9rem;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+            margin-bottom: 0.4rem;
+            background: white;
+        }
+        .slot-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+        }
+        .slot {
+            padding: 0.65rem 0.2rem;
+            border: 2px solid #cfdccf;
+            border-radius: 6px;
+            background: white;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            color: #1a472a;
+            transition: all 0.15s;
+        }
+        .slot:hover { border-color: #96C61C; }
+        .slot.sel { background: #96C61C; border-color: #7aa814; color: #1a472a; }
+        .slot.busy {
+            background: #e3e3e3;
+            border-color: #d5d5d5;
+            color: #999;
+            cursor: not-allowed;
+            text-decoration: line-through;
+        }
+        .bk-submit { width: 100%; margin-top: 1.2rem; font-size: 1.1rem; padding: 1rem; }
+        .bk-submit:disabled { opacity: 0.6; cursor: wait; }
+        .bk-msg { margin-top: 0.8rem; font-weight: 600; min-height: 1.4em; }
+        .bk-msg.ok { color: #2d7a1f; }
+        .bk-msg.err { color: #c0392b; }
+        .bk-policy {
+            background: #fff8e6;
+            border: 1px solid #f0dfa8;
+            border-radius: 6px;
+            padding: 0.8rem 1rem;
+            margin-top: 1.1rem;
+            font-size: 0.92rem;
+            color: #6b5a1e;
+            line-height: 1.5;
+        }
+        .bk-policy input { margin-right: 0.5rem; transform: scale(1.2); }
+        .bk-pago {
+            margin-top: 1rem;
+            background: #f0f7f3;
+            border: 2px solid #96C61C;
+            border-radius: 8px;
+            padding: 1.2rem;
+            line-height: 1.7;
+        }
+        .bk-pago h4 { color: #1a472a; margin-bottom: 0.5rem; }
+        .bk-pago .dato { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px dashed #cfdccf; padding: 0.3rem 0; }
+        .bk-pago .dato b { color: #1a472a; }
+
+        footer {
+            background: #0d2817;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        footer p { margin: 0.5rem 0; }
+
+        @media (max-width: 768px) {
+            .hero-overlay h1 { font-size: 1.9rem; }
+            nav ul { gap: 1rem; }
+            h2 { font-size: 1.5rem; }
+            .contact-btn, .whatsapp-btn {
+                display: block;
+                margin: 0.6rem 0 0;
+                width: 100%;
+                text-align: center;
+            }
+            .info-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero con foto de la cancha -->
+    <div class="hero">
+        <img src="cancha.jpg" alt="Cancha de frontón del Frontón Hernández en San Mateo Cuautepec" class="hero-img">
+        <div class="hero-overlay">
+            <h1>🎾 Frontón Hernández</h1>
+            <p>San Mateo Cuautepec, Tultitlán · Estado de México</p>
+            <div class="hero-cta">
+                <a href="https://wa.me/525533487650?text=Hola,%20quiero%20hacer%20una%20reserva%20en%20Frontón%20Hernández" class="whatsapp-btn" style="margin:0;">📲 Reservar por WhatsApp</a>
+                <a href="#reservar" class="contact-btn" style="margin:0;">📅 Reservar Cancha</a>
+            </div>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#reservar">Reservar</a></li>
+            <li><a href="#horarios">Horarios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="torneos.html">Torneos</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Bienvenida + Video -->
+        <section id="inicio">
+            <h2>Bienvenido a Frontón Hernández</h2>
+            <p style="font-size: 1.1rem; color: #555; margin-bottom: 1.5rem;">
+                Somos tu espacio para jugar frontón en San Mateo Cuautepec. Un ambiente familiar,
+                cálido y perfecto para disfrutar del juego que amas. ¡Ven a divertirte!
+            </p>
+            <div class="video-wrap">
+                <video controls playsinline preload="metadata">
+                    <source src="VIDEO-2025-11-30-14-15-07.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento video.
+                </video>
+            </div>
+        </section>
+
+        <!-- Reserva de cancha -->
+        <section id="reservar">
+            <h2>📅 Reservar Cancha</h2>
+            <p style="color:#555; margin-bottom:1rem;">Elige el día y la hora. Las horas en gris ya están ocupadas. La reserva se confirma al completar el pago por transferencia (<strong id="precioTxt"></strong>).</p>
+            <div class="booking-card">
+                <label class="bk-label" for="bkFecha">1. Elige el día</label>
+                <input type="date" id="bkFecha" class="bk-input">
+
+                <label class="bk-label">2. Elige la hora (renta por hora)</label>
+                <div class="slot-grid" id="slotGrid"></div>
+
+                <label class="bk-label">3. Tus datos</label>
+                <input type="text" id="bkNombre" class="bk-input" placeholder="Tu nombre" maxlength="60">
+                <input type="tel" id="bkTel" class="bk-input" placeholder="Tu teléfono (WhatsApp)" maxlength="20">
+
+                <div class="bk-policy">
+                    <label>
+                        <input type="checkbox" id="bkPolitica">
+                        Acepto la <strong>política de cancelación</strong>: si cancelo con menos de <strong>24 horas</strong> de anticipación, <strong>no hay reembolso</strong>.
+                    </label>
+                </div>
+
+                <button class="contact-btn bk-submit" id="bkBtn" onclick="enviarReserva()">Reservar y pagar</button>
+                <p id="bkMsg" class="bk-msg"></p>
+                <div id="bkPago" class="bk-pago" style="display:none;"></div>
+            </div>
+        </section>
+
+        <!-- Horarios -->
+        <section id="horarios">
+            <h2>Horarios</h2>
+            <div class="info-card">
+                <h3>📅 Abierto Todos los Días</h3>
+                <p><strong>Lunes a Domingo:</strong> 10:00 AM – 7:00 PM</p>
+                <p style="margin-top: 1rem; color: #7aa814; font-weight: 600;">¡Abierto incluidos días feriados!</p>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto">
+            <h2>Contacto y Reservas</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>📱 Teléfono</h3>
+                    <p><strong>Armando Hernández</strong></p>
+                    <p>+52 55 3348 7650</p>
+                    <a href="tel:+525533487650" class="contact-btn">Llamar Ahora</a>
+                    <a href="https://wa.me/525533487650?text=Hola,%20quiero%20hacer%20una%20reserva%20en%20Frontón%20Hernández"
+                       class="whatsapp-btn">WhatsApp</a>
+                </div>
+                <div class="info-card">
+                    <h3>📍 Dirección</h3>
+                    <p>Calle Nezahualcóyotl</p>
+                    <p>Manzana 140, Lote 13</p>
+                    <p>Col. Solidaridad 2a. Sección</p>
+                    <p>San Mateo Cuautepec, Tultitlán, Estado de México</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ubicación -->
+        <section id="ubicacion">
+            <h2>Cómo Llegar</h2>
+            <div class="location-info">
+                <p><strong>Dirección completa:</strong><br>
+                Calle Nezahualcóyotl, Manzana 140, Lote 13, Col. Solidaridad 2a. Sección, San Mateo Cuautepec, Tultitlán, Estado de México</p>
+            </div>
+            <iframe id="map"
+                src="https://www.google.com/maps?q=Calle+Nezahualc%C3%B3yotl,+Solidaridad+2a+Secci%C3%B3n,+San+Mateo+Cuautepec,+Tultitl%C3%A1n,+Estado+de+M%C3%A9xico&output=embed&hl=es"
+                allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa: Frontón Hernández en San Mateo Cuautepec"></iframe>
+        </section>
+
+        <!-- Torneos -->
+        <div class="app-section" id="torneos">
+            <h2>🏆 Torneos de Frontón</h2>
+            <p style="font-size: 1.1rem; margin: 1rem 0;">
+                Organizamos torneos y tenemos una app para gestionarlos:
+                inscripciones, parejas, resultados, posiciones y pagos.
+            </p>
+            <a href="torneos.html" class="app-btn">Abrir App de Torneos</a>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>Frontón Hernández</strong></p>
+        <p>San Mateo Cuautepec, Tultitlán, Estado de México</p>
+        <p>📱 +52 55 3348 7650 · Atiende: Armando Hernández</p>
+        <p style="margin-top: 1.5rem; opacity: 0.8; font-size: 0.9rem;">© 2026 Frontón Hernández. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    <script>
+    // Misma base de datos que la app de torneos
+    var db = null;
+    try {
+        firebase.initializeApp({apiKey:"AIzaSyBA46H5_IwNS1sZmFCCf-6xoxVUQIrEtts",authDomain:"fronton-hernandez.firebaseapp.com",databaseURL:"https://fronton-hernandez-default-rtdb.firebaseio.com",projectId:"fronton-hernandez",storageBucket:"fronton-hernandez.firebasestorage.app",messagingSenderId:"865934109628",appId:"1:865934109628:web:ba16c9b3caa9842f3ed9b9"});
+        db = firebase.database();
+    } catch (e) { /* sin conexión: la reserva se envía solo por correo */ }
+
+    // ── CONFIGURACIÓN (editar aquí) ─────────────────────────────
+    var PRECIO_DIA = 150;      // $ MXN por hora sin luz
+    var PRECIO_LUZ = 200;      // $ MXN por hora con luz
+    var HORA_LUZ = 18;         // desde esta hora (6 pm) se cobra con luz
+    var EMAIL_DUENO = 'jahl@36lc.ca';
+    // El pago es por transferencia. Los datos bancarios (banco, nombre,
+    // CLABE) se leen de la misma configuración que usa la app de torneos
+    // (Admin ⚙️ → Datos para transferencia).
+    // ────────────────────────────────────────────────────────────
+
+    var HORAS = ['10:00','11:00','12:00','13:00','14:00','15:00','16:00','17:00','18:00'];
+    function precioDe(h) { return parseInt(h) >= HORA_LUZ ? PRECIO_LUZ : PRECIO_DIA; }
+    document.getElementById('precioTxt').textContent = '$' + PRECIO_DIA + ' MXN de día · $' + PRECIO_LUZ + ' MXN con luz desde las 6 pm';
+    var slotSel = null;
+    var ocupadas = {};
+
+    // Datos bancarios desde la config de la app de torneos
+    var cfgBanco = null;
+    if (db) {
+        db.ref('fronton-hernandez/cfg').once('value').then(function(snap) {
+            var c = snap.val();
+            if (c && (c.clabe || c.banco)) cfgBanco = c;
+        }).catch(function(){});
+    }
+
+    var elFecha = document.getElementById('bkFecha');
+    var elGrid = document.getElementById('slotGrid');
+    var elMsg = document.getElementById('bkMsg');
+
+    // fecha mínima = hoy
+    var hoy = new Date();
+    var hoyStr = hoy.getFullYear() + '-' + String(hoy.getMonth()+1).padStart(2,'0') + '-' + String(hoy.getDate()).padStart(2,'0');
+    elFecha.min = hoyStr;
+    elFecha.value = hoyStr;
+
+    function pintarSlots() {
+        elGrid.innerHTML = '';
+        HORAS.forEach(function(h) {
+            var d = document.createElement('div');
+            var fin = (parseInt(h) + 1) + ':00';
+            d.innerHTML = h + ' – ' + fin + '<br><small>$' + precioDe(h) + (parseInt(h) >= HORA_LUZ ? ' 💡' : '') + '</small>';
+            d.className = 'slot' + (ocupadas[h] ? ' busy' : (slotSel === h ? ' sel' : ''));
+            if (!ocupadas[h]) {
+                d.onclick = function() { slotSel = h; pintarSlots(); };
+            }
+            elGrid.appendChild(d);
+        });
+    }
+
+    function cargarOcupadas() {
+        ocupadas = {}; slotSel = null; pintarSlots();
+        if (!db || !elFecha.value) return;
+        db.ref('reservas/' + elFecha.value).once('value').then(function(snap) {
+            ocupadas = {};
+            snap.forEach(function(c) { var r = c.val(); if (r && r.hora) ocupadas[r.hora] = true; });
+            if (slotSel && ocupadas[slotSel]) slotSel = null;
+            pintarSlots();
+        }).catch(function(){ /* si falla la lectura, se dejan todas libres */ });
+    }
+
+    elFecha.addEventListener('change', cargarOcupadas);
+    cargarOcupadas();
+
+    function msg(t, cls) { elMsg.textContent = t; elMsg.className = 'bk-msg ' + (cls || ''); }
+
+    function esc(s) { var d = document.createElement('div'); d.textContent = s || ''; return d.innerHTML; }
+
+    function mostrarDatosPago(precio, fecha) {
+        var box = document.getElementById('bkPago');
+        var html = '<h4>🏦 Paga tu reserva por transferencia ($' + precio + ' MXN)</h4>';
+        if (cfgBanco) {
+            html += '<div class="dato"><span>Banco</span><b>' + esc(cfgBanco.banco) + '</b></div>';
+            if (cfgBanco.benef) html += '<div class="dato"><span>A nombre de</span><b>' + esc(cfgBanco.benef) + '</b></div>';
+            if (cfgBanco.clabe) html += '<div class="dato"><span>CLABE</span><b>' + esc(cfgBanco.clabe) + '</b></div>';
+            if (cfgBanco.cuenta) html += '<div class="dato"><span>Tarjeta</span><b>' + esc(cfgBanco.cuenta) + '</b></div>';
+        } else {
+            html += '<p>Pídenos los datos bancarios por WhatsApp y te los mandamos al momento.</p>';
+        }
+        html += '<p style="margin-top:0.7rem;">Transfiere <b>exactamente $' + precio + ' MXN</b> y manda tu comprobante por '
+             + '<a href="https://wa.me/525533487650?text=' + encodeURIComponent('Hola, ya reservé para el ' + fecha + ' y aquí está mi comprobante de transferencia') + '"><b>WhatsApp</b></a> para confirmar tu cancha.</p>'
+             + '<p style="font-size:0.85rem;color:#8a6d1a;">⚠️ Recuerda: cancelaciones con menos de 24 horas de anticipación no tienen reembolso.</p>';
+        box.innerHTML = html;
+        box.style.display = 'block';
+        box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function enviarReserva() {
+        var fecha = elFecha.value;
+        var nombre = document.getElementById('bkNombre').value.trim();
+        var tel = document.getElementById('bkTel').value.trim();
+        if (!fecha) return msg('Elige el día de tu reserva.', 'err');
+        if (!slotSel) return msg('Elige una hora disponible.', 'err');
+        if (!nombre) return msg('Escribe tu nombre.', 'err');
+        if (!tel) return msg('Escribe tu teléfono para confirmarte.', 'err');
+        if (!document.getElementById('bkPolitica').checked) return msg('Debes aceptar la política de cancelación para continuar.', 'err');
+
+        var btn = document.getElementById('bkBtn');
+        btn.disabled = true;
+        msg('Enviando tu reserva…');
+
+        var precio = precioDe(slotSel);
+        var reserva = { fecha: fecha, hora: slotSel, nombre: nombre, telefono: tel, precio: precio, pago: 'transferencia', estado: 'pendiente_pago', politicaAceptada: true, creada: new Date().toISOString() };
+
+        // 1) Guardar en la base de datos (bloquea la hora para otros)
+        var guardar = db
+            ? db.ref('reservas/' + fecha).push(reserva)
+            : Promise.resolve();
+
+        // 2) Correo al dueño vía FormSubmit
+        var correo = fetch('https://formsubmit.co/ajax/' + EMAIL_DUENO, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+                _subject: '🎾 Nueva reserva: ' + fecha + ' a las ' + slotSel + ' — ' + nombre + ' ($' + precio + ')',
+                Fecha: fecha,
+                Hora: slotSel + ' – ' + (parseInt(slotSel) + 1) + ':00',
+                Nombre: nombre,
+                Telefono: tel,
+                Precio: '$' + precio + ' MXN' + (precio === PRECIO_LUZ ? ' (con luz)' : ''),
+                Pago: 'Por transferencia — se le mostraron los datos bancarios; verificar el depósito',
+                Politica: 'Aceptó: sin reembolso si cancela con menos de 24 horas',
+                _template: 'table'
+            })
+        });
+
+        Promise.allSettled([guardar, correo]).then(function(res) {
+            btn.disabled = false;
+            var guardoOk = res[0].status === 'fulfilled';
+            var correoOk = res[1].status === 'fulfilled' && res[1].value && res[1].value.ok;
+            if (guardoOk || correoOk) {
+                ocupadas[slotSel] = true; slotSel = null; pintarSlots();
+                document.getElementById('bkNombre').value = '';
+                document.getElementById('bkTel').value = '';
+                document.getElementById('bkPolitica').checked = false;
+                msg('✅ ¡Reserva registrada!', 'ok');
+                mostrarDatosPago(precio, fecha);
+            } else {
+                msg('No se pudo enviar. Márcanos o mándanos WhatsApp al +52 55 3348 7650.', 'err');
+            }
+        });
+    }
+    </script>
+</body>
+</html>
